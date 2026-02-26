@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SapoPerro - La Calle Lo Vio Primero</title>
+    <style>
+        :root {
+            --bg: #f5f2eb;          /* Beige claro como Zanerobe */
+            --dark: #1a1a1a;
+            --accent: #c8102e;      /* Rojo mamón colombiano para CTAs */
+            --text: #111;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.5;
+        }
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255,255,255,0.92);
+            backdrop-filter: blur(12px);
+            z-index: 100;
+            padding: 20px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(0,0,0,0.08);
+        }
+        .logo img {
+            height: 45px;
+        }
+        nav a {
+            margin-left: 32px;
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            font-size: 1.05rem;
+            letter-spacing: 0.5px;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: var(--accent);
+        }
+        .hero {
+            height: 100vh;
+            background: url('https://i.imgur.com/[PEGA-AQUÍ-LINK-DIRECTO-DEL-BANNER].jpg') center/cover no-repeat;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+        .hero-overlay {
+            background: rgba(0,0,0,0.45);
+            padding: 50px 40px;
+            border-radius: 8px;
+            max-width: 90%;
+        }
+        .hero h1 {
+            font-size: 5.5rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 8px;
+            margin-bottom: 12px;
+        }
+        .hero .lema {
+            font-size: 2.4rem;
+            font-style: italic;
+            margin-bottom: 30px;
+        }
+        .hero .subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 40px;
+        }
+        .btn-primary {
+            background: var(--accent);
+            color: white;
+            padding: 16px 48px;
+            border: none;
+            font-size: 1.3rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+        .btn-primary:hover {
+            background: #a80d26;
+        }
+        section {
+            padding: 120px 6% 80px;
+        }
+        h2.section-title {
+            text-align: center;
+            font-size: 3.2rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 6px;
+            margin-bottom: 60px;
+            color: var(--dark);
+        }
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+        }
+        .product-card {
+            background: white;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+        .product-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+        }
+        .product-card img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.6s ease;
+        }
+        .product-card:hover img {
+            transform: scale(1.06);
+        }
+        .product-info {
+            padding: 24px;
+            text-align: center;
+        }
+        .product-info h3 {
+            font-size: 1.4rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+        .product-info p.price {
+            font-size: 1.3rem;
+            color: var(--accent);
+            font-weight: bold;
+            margin-bottom: 16px;
+        }
+        .product-info .btn {
+            background: var(--dark);
+            color: white;
+            padding: 12px 32px;
+            border: none;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+        .product-info .btn:hover {
+            background: var(--accent);
+        }
+        footer {
+            background: var(--dark);
+            color: #ccc;
+            text-align: center;
+            padding: 60px 6%;
+            font-size: 0.95rem;
+        }
+        footer .lema {
+            font-size: 1.8rem;
+            font-style: italic;
+            color: white;
+            margin-bottom: 20px;
+        }
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 3.8rem; }
+            .hero .lema { font-size: 1.8rem; }
+            nav a { margin-left: 20px; font-size: 0.95rem; }
+            h2.section-title { font-size: 2.4rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="https://i.imgur.com/[PEGA-LINK-DE-TU-LOGO].png" alt="SapoPerro">
+        </div>
+        <nav>
+            <a href="#">Shop</a>
+            <a href="#">Drops</a>
+            <a href="#">Colecciones</a>
+            <a href="#">About</a>
+            <a href="https://www.instagram.com/sapoperroproject_/" target="_blank">IG</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <div class="hero-overlay">
+            <h1>SapoPerro</h1>
+            <div class="lema">La calle lo vio primero</div>
+            <div class="subtitle">Prendas de alta calidad con actitud del barrio colombiano</div>
+            <button class="btn-primary">SHOP THE DROP</button>
+        </div>
+    </div>
+
+    <section>
+        <h2 class="section-title">SHOP THE CURRENT DROP</h2>
+        <div class="products-grid">
+
+            <!-- Producto 1: Usa tu foto real -->
+            <div class="product-card">
+                <img src="https://i.imgur.com/[LINK-DIRECTO-DE-URBAN-VIBES].jpg" alt="Camiseta Screen Urban Vibes">
+                <div class="product-info">
+                    <h3>Camiseta Screen Urban Vibes</h3>
+                    <p class="price">$100.000 COP</p>
+                    <button class="btn">Añadir al Carrito</button>
+                </div>
+            </div>
+
+            <!-- Producto 2: Ejemplo Luffy / Anime -->
+            <div class="product-card">
+                <img src="https://via.placeholder.com/500x700?text=Camiseta+Luffy+SapoPerro" alt="Camiseta Luffy">
+                <div class="product-info">
+                    <h3>Camiseta Screen Luffy Edition</h3>
+                    <p class="price">$100.000 COP</p>
+                    <button class="btn">Añadir al Carrito</button>
+                </div>
+            </div>
+
+            <!-- Producto 3: Otra screen -->
+            <div class="product-card">
+                <img src="https://via.placeholder.com/500x700?text=Camiseta+Screen+Colab" alt="Colab Artista">
+                <div class="product-info">
+                    <h3>Camiseta Screen By Artist</h3>
+                    <p class="price">$100.000 COP</p>
+                    <button class="btn">Añadir al Carrito</button>
+                </div>
+            </div>
+
+            <!-- Agrega más cards aquí para las bordadas y gorras -->
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="lema">"La calle lo vio primero"</div>
+        <p>© 2026 SapoPerro Project | Bogotá, Colombia | Envíos nacionales</p>
+        <p>Síguenos en <a href="https://www.instagram.com/sapoperroproject_/" style="color: var(--accent);">Instagram</a> 🐸🐶</p>
+    </footer>
+
+</body>
+</html>
